@@ -17,6 +17,7 @@ Meu foco é **controles internos de TI, gestão de mudanças, conformidade e mel
 
 <a href="https://www.credly.com/badges/1087883d-f311-4bf4-b4dd-3e6623d9cd2e/public_url"><img src="https://images.credly.com/size/340x340/images/0b899540-af72-46e9-a89c-f8192e1f6c1c/ISACA_COBIT.png" width="110" alt="COBIT 2019 Foundation - ISACA"></a>
 <a href="https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-4-foundation-2565"><img src="https://badges.peoplecert.org/Badges/Template/en/180/ec721fda-bb43-434e-8ef8-e99f8c748ee4" width="110" alt="ITIL 4 Foundation - PeopleCert"></a>
+<img src="assets/exin-isfs-badge.png" width="110" alt="EXIN Information Security Foundation (ISFS) - EXIN">
 
 **Cursos:** Modelagem de Processos na Prática, BPM e BPMN 2.0 (20 h) – ABPMP Brasil · ServiceNow Administration Fundamentals – ServiceNow
 
