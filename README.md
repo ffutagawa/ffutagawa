@@ -15,6 +15,8 @@ Meu foco é **controles internos de TI, gestão de mudanças, conformidade e mel
 - **EXIN Information Security Foundation based on ISO/IEC 27001 (ISFS)** – EXIN
 - **Lean Six Sigma Yellow Belt** – FM2S
 
+<a href="https://www.credly.com/badges/1087883d-f311-4bf4-b4dd-3e6623d9cd2e/public_url"><img src="https://images.credly.com/size/340x340/images/0b899540-af72-46e9-a89c-f8192e1f6c1c/ISACA_COBIT.png" width="110" alt="COBIT 2019 Foundation - ISACA"></a>
+
 **Cursos:** Modelagem de Processos na Prática, BPM e BPMN 2.0 (20 h) – ABPMP Brasil · ServiceNow Administration Fundamentals – ServiceNow
 
 ## Formação
