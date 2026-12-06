@@ -1,12 +1,38 @@
 # Fabrício Futagawa
 
-**Governança de TI · Gestão de Serviços (ITIL 4) · Processos BPMN · Melhoria contínua**
+**Analista de Governança de TI e ITSM · GRC · Processos**
 
-Mais de 10 anos em sustentação de ERP, lidando com incidentes, SLAs e GMUDs no dia a dia. Hoje aplico essa experiência em governança de TI: modelo processos, defino indicadores e investigo causas com dados.
+Analista de TI com mais de 15 anos de experiência, dos quais mais de 10 em sustentação de ERP para varejo, em rotinas com impacto fiscal e financeiro. Atuo com mudanças controladas (GMUD), homologações, registro de evidências e documentação de procedimentos, em uma operação com 52 clientes e cerca de 175 chamados por mês. Investigo inconsistências com SQL para embasar decisões com dados e mapeio processos AS-IS/TO-BE em BPMN 2.0.
 
-**Formação e estudos:** ITIL® 4 · COBIT® 2019 · ISO/IEC 27001 · Lean Six Sigma Yellow Belt · BPM/BPMN (ABPMP Brasil)
+Meu foco é **controles internos de TI, gestão de mudanças, conformidade e melhoria contínua** em ambientes ERP.
 
-**Ferramentas:** Bizagi Modeler · Power BI · Excel · Python · SQL
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-fabricio--futagawa-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fabricio-futagawa)
+
+## Certificações
+
+- **COBIT® 2019 Foundation** – ISACA
+- **ITIL® 4 Foundation** – PeopleCert
+- **EXIN Information Security Foundation based on ISO/IEC 27001 (ISFS)** – EXIN
+- **Lean Six Sigma Yellow Belt** – FM2S
+
+**Cursos:** Modelagem de Processos na Prática, BPM e BPMN 2.0 (20 h) – ABPMP Brasil · ServiceNow Administration Fundamentals – ServiceNow
+
+## Formação
+
+- **Pós-graduação em Gestão de Projetos** – Universidade Presbiteriana Mackenzie (em andamento, conclusão prevista em 2027)
+- **MBA em Gerenciamento de TI** – Anhanguera (concluído)
+- **MBA em Processos** – Anhanguera (concluído em 2026)
+- **Bacharelado em Sistemas de Informação** – Unianchieta (2011)
+
+## Competências
+
+| Área | O que aplico |
+| --- | --- |
+| Governança e controles | COBIT 2019, noções de ISO/IEC 27001 e LGPD, controle de mudanças e de acessos, evidências |
+| ITSM / ITIL 4 | Incidentes, problemas, mudanças (GMUD), SLAs e KPIs, base de conhecimento, melhoria contínua |
+| Processos | BPM, BPMN 2.0 (AS-IS/TO-BE), Lean Six Sigma, documentação e padronização |
+| Dados e ERP | SQL Server, Informix, Delphi, ADVPL; estoque, compras, financeiro e fiscal (ICMS, CFOP, MDF-e) |
+| Ferramentas | Bizagi Modeler, Power BI, ServiceNow (fundamentos), Tolvdesk, Pacote Office |
 
 ## Projetos em destaque
 
