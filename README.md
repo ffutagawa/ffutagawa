@@ -47,5 +47,6 @@ Meu foco é **controles internos de TI, gestão de mudanças, conformidade e mel
 | **DMAIC: SLA fiscal** | Projeto Lean Six Sigma do problema ao plano de controle. Identificou a causa de 14 dos 15 atrasos | [Ver caso](https://ffutagawa.github.io/DMAIC-sla-fiscal/) |
 | **Governança de TI integrada** | ITIL 4, COBIT 2019 e ISO/IEC 27001 aplicados a uma empresa fictícia: documento de 84 páginas, 7 processos BPMN e planilha com SoA e riscos | [Ver repositório](https://github.com/ffutagawa/Projeto-governanca-ti) |
 | **Processos ITIL no Bizagi** | Incidentes, problemas e requisições modelados no Bizagi Modeler | [Ver repositório](https://github.com/ffutagawa/Processos-ITIL-Bizagi) |
+| **Requisição legal CBS/IBS** | Triagem requisição × mudança (ITIL 4), análise de impacto, GMUD com rollback, rastreabilidade, SQL e painel | [Ver repositório](https://github.com/ffutagawa/Requisicao-legal-cbs-ibs) · [Painel](https://ffutagawa.github.io/Requisicao-legal-cbs-ibs/dashboard/) |
 
 > Os projetos usam dados fictícios e indicam suas limitações em cada README.
